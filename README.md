@@ -171,5 +171,5 @@ LICENSE          MIT (includes Liz Rice's notice for the adapted part)
 4. [digit-recognition](https://github.com/satushankar/digit-recognition)
 5. gpt-from-scratch
 6. rag-from-scratch
-7. git-from-scratch
+7. [git-from-scratch](https://github.com/satushankar/git-from-scratch)
 8. **docker-from-scratch** (this one)
